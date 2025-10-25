@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio de Herencia con DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ejercicio de Herencia con Clases y DOM</h1>
+
+  <div class="contenedor">
+    <button id="btnAnimal">Mostrar Animal</button>
+    <button id="btnVehiculo">Mostrar Vehículo</button>
+    <button id="btnFruta">Mostrar Fruta</button>
+    <button id="btnVerdura">Mostrar Verdura</button>
+    <button id="btnRopa">Mostrar Ropa</button>
+  </div>
+
+  <div id="resultado" class="resultado"></div>
+
+  <script type="module">
+    import './Animal.js';
+    import './Vehiculo.js';
+    import './Fruta.js';
+    import './Verdura.js';
+    import './Ropa.js';
+
+    const resultado = document.getElementById('resultado');
+
+    document.getElementById('btnAnimal').addEventListener('click', () => {
+      resultado.innerHTML = "<p>Firulais dice: ¡Guau!</p>";
+    });
+
+    document.getElementById('btnVehiculo').addEventListener('click', () => {
+      resultado.innerHTML = "<p>Toyota acelera por la carretera.</p>";
+    });
+
+    document.getElementById('btnFruta').addEventListener('click', () => {
+      resultado.innerHTML = "<p>La Manzana es una fruta roja y dulce.</p>";
+    });
+
+    document.getElementById('btnVerdura').addEventListener('click', () => {
+      resultado.innerHTML = "<p>Zanahoria es una verdura anaranjada y crujiente.</p>";
+    });
+
+    document.getElementById('btnRopa').addEventListener('click', () => {
+      resultado.innerHTML = "<p>La Camisa es cómoda y de algodón.</p>";
+    });
+  </script>
+</body>
+</html>
